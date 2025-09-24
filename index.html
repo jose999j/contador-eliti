@@ -1,0 +1,22 @@
+<!DOCTYPE HTML>
+  <html>
+    <head>
+      <tittle>mi contador</title>
+    </head>
+    <body>
+      <h1>contador</h1>
+      <p id="pantalla">0</p>
+      <button onclick="incrementar()">mais</button>
+      <button onclick="menos()">restar</button>
+      <script>
+        let contador = 0
+        funcion incrementar() {
+          contador = contador + 1
+          document.queryselector("#pantalla").innerText = contador
+        }
+                funcion menos() {
+          contador = contador - 1
+          document.queryselector("#pantalla").innerText = contador
+      </script>
+    </body>
+  </html>
